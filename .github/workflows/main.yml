@@ -1,6 +1,4 @@
-name: Build plugins
-
-on:
+name: 
   push:
   workflow_dispatch:
 
